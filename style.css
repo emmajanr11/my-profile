@@ -1,0 +1,128 @@
+/* --------- BASE ----------- */
+body {
+  background-color: #87CEEB;
+  color: #575F7D;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Titres */
+h1, h2 {
+  font-family: 'Lora', serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 28px;
+  color: #575F7D;
+}
+
+h2 {
+  font-size: 22px;
+  color: darkblue;
+}
+
+/* Liens */
+a {
+  text-decoration: none;
+  color: #6B72E1;
+  font-weight: bold;
+}
+
+a:hover {
+  color: pink;
+}
+
+/* --------- STRUCTURE ----------- */
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+/* Carte style Le Wagon */
+.card {
+  background: white;
+  padding: 40px;
+  margin: 30px 0;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+  text-align: center;
+}
+
+/* Avatar */
+.avatar {
+  width: 150px;
+  border-radius: 50%;
+  margin: 20px 0;
+
+}
+
+/* Bouton */
+.btn {
+  display: inline-block;
+  background-color: #6B72E1;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+.btn:hover {
+  background-color: #4e52b7;
+}
+
+
+
+/* Réseaux sociaux */
+.socials {
+  list-style: none;
+  padding: 0;
+}
+
+.socials li {
+  margin: 10px 0;
+}
+
+/* Large tablets / small laptops */
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+/* Smartphones */
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+
+  /* Pour que tout reste lisible sur mobile */
+  h1 {
+    font-size: 22px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .avatar {
+    width: 120px;
+  }
+}
+
